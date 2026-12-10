@@ -72,12 +72,12 @@ spec:
       <img src="https://img.shields.io/badge/Cognito-DD344C?style=flat-square&logo=amazonaws&logoColor=white" alt="Cognito"/>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/MP-30/AI-assisted-Linux-debugging">AI-assisted Linux Debugging</a></h3>
-      <p>FastAPI service and CLI that snapshots a Linux host's health and uses runbook retrieval with a local LLM to suggest root causes and fixes.</p>
+      <h3><a href="https://github.com/MP-30/AI-assisted-Linux-debugging/tree/lm-studio">Linux Debug Assistant</a></h3>
+      <p>A FastAPI service and CLI collect Linux metrics and classify journal errors. PostgreSQL with pgvector retrieves relevant runbooks, and Gemma in LM Studio uses them to suggest diagnostic checks. Docker Compose runs the API and database.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-      <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square" alt="ChromaDB"/>
-      <img src="https://img.shields.io/badge/RAG-6366F1?style=flat-square" alt="RAG"/>
+      <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"/>
+      <img src="https://img.shields.io/badge/LM_Studio-635BFF?style=flat-square" alt="LM Studio"/>
     </td>
   </tr>
   <tr>
