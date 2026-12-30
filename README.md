@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&color=0%3A166534%2C50%3A65A30D%2C100%3ACA8A04&fontColor=FFFFFF&descColor=FEF9C3&text=Aditya%20Bhadauriya&fontSize=50&fontAlignY=35&desc=AI%20and%20Backend%20Engineer(Python)%20%7C%20RAG%20%7C%20Platform%20Engineering&descSize=18&descAlignY=55&animation=fadeIn"/>
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&color=0%3A14532D%2C50%3A3F7D1A%2C100%3AB58A0B&fontColor=FFFFFF&descColor=FFFFFF&text=Aditya%20Bhadauriya&fontSize=50&fontAlignY=35&desc=AI%20and%20Backend%20Engineer(Python)%20%7C%20RAG%20%7C%20Platform%20Engineering&descSize=18&descAlignY=55&animation=fadeIn" alt="Aditya Bhadauriya — AI & Backend Engineer(Python) | RAG | Platform Engineering"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&color=0%3A166534%2C50%3A65A30D%2C100%3ACA8A04&fontColor=FFFFFF&descColor=FEF9C3&text=Aditya%20Bhadauriya&fontSize=50&fontAlignY=35&desc=AI%20and%20Backend%20Engineer%20(Python)%20%7C%20RAG%20%7C%20Platform%20Engineering&descSize=18&descAlignY=55&animation=fadeIn"/>
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&color=0%3A14532D%2C50%3A3F7D1A%2C100%3AB58A0B&fontColor=FFFFFF&descColor=FFFFFF&text=Aditya%20Bhadauriya&fontSize=50&fontAlignY=35&desc=AI%20and%20Backend%20Engineer%20(Python)%20%7C%20RAG%20%7C%20Platform%20Engineering&descSize=18&descAlignY=55&animation=fadeIn" alt="Aditya Bhadauriya — AI & Backend Engineer(Python) | RAG | Platform Engineering"/>
   </picture>
 </p>
 
